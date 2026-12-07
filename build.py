@@ -99,6 +99,7 @@ def head(title, desc, canonical, extra_schema=""):
 <meta property="og:image" content="{img(HERO_IMG, 1200)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="google-site-verification" content="{GSC_TOKEN}">
+<meta name="google-site-verification" content="JZepYyYtFUdywvCjZ5hTIveKuafyEFcUsAkfAbchsy0">
 <meta name="geo.region" content="TR-59">
 <meta name="geo.placename" content="Çorlu, Tekirdağ">
 <meta name="theme-color" content="#14181f">
