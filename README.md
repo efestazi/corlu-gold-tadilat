@@ -2,7 +2,7 @@
 
 Tadilat/tamirat tanıtım sitesi: fayans, şap, boya, badana, alçı, sıva, beton.
 
-- Canlı: https://corlu-gold-tadilat.vercel.app
+- Canlı: https://corlugoldtadilat.xyz
 - Repo: `efestazi/corlu-gold-tadilat` — `main`e push = Vercel otomatik yayın (Git bağlantısı 7 Ara 2026 kuruldu)
 - Telefon / WhatsApp: 0551 473 23 90
 - Hizmet bölgesi: Çorlu merkezli; Çerkezköy, Kapaklı, Ergene, Süleymanpaşa, Marmaraereğlisi, Saray, Muratlı

@@ -7,7 +7,7 @@ Metin/telefon/hizmet değişikliği BURADAN yapılır, sonra tekrar çalıştır
 import os
 from datetime import date
 
-BASE_URL = "https://corlu-gold-tadilat.vercel.app"
+BASE_URL = "https://corlugoldtadilat.xyz"
 MARKA = "Çorlu Gold Tadilat"
 TEL_GORUNEN = "0551 473 23 90"
 TEL_LINK = "+905514732390"
