@@ -12,7 +12,7 @@ MARKA = "Çorlu Gold Tadilat"
 TEL_GORUNEN = "0551 473 23 90"
 TEL_LINK = "+905514732390"
 WA_LINK = "https://wa.me/905514732390?text=Merhaba%2C%20tadilat%20i%C3%A7in%20fiyat%20almak%20istiyorum."
-GSC_TOKEN = "Koh_UBL7CfCPkX15N-6u57B1_zDPEVbDPZlSSmLoEcY"
+GSC_TOKEN = "YVAqySMMpy2Axvl9g7N53HE6dWRlOzrARVXPlqxZ_J0"  # cahitbenishti hesabı
 DIR = os.path.dirname(os.path.abspath(__file__))
 
 
