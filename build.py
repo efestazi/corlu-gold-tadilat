@@ -70,6 +70,11 @@ ILCELER = [
     ("muratli", "Muratlı", "Muratlı merkez ve çevre mahalleler dahil"),
 ]
 
+# İlçe adlarının bulunma hâli (Türkçe ses uyumu: Çerkezköy'de, Marmaraereğlisi'nde ...)
+BULUNMA = {"Çorlu": "Çorlu'da", "Çerkezköy": "Çerkezköy'de", "Kapaklı": "Kapaklı'da", "Ergene": "Ergene'de",
+           "Süleymanpaşa": "Süleymanpaşa'da", "Marmaraereğlisi": "Marmaraereğlisi'nde", "Saray": "Saray'da",
+           "Muratlı": "Muratlı'da"}
+
 SSS = [
     ("Keşif ücretli mi?", "Hayır. Çorlu ve çevresinde yerinde keşif ve fiyat teklifi ücretsizdir. WhatsApp'tan fotoğraf göndererek ön fiyat da alabilirsiniz."),
     ("Malzemeyi siz mi alıyorsunuz?", "İsterseniz malzeme + işçilik birlikte verilir, isterseniz yalnız işçilik. Teklifte iki seçenek ayrı ayrı yazılır."),
@@ -290,12 +295,12 @@ def main():
     # İlçe sayfaları
     for slug, ad, tanim in ILCELER:
         t = f"{ad} Tadilat ve Tamirat | Fayans, Şap, Boya | {TEL_GORUNEN}"
-        d = (f"{ad}'da fayans, şap, boya, badana, alçı, sıva ve beton işleri. "
+        d = (f"{BULUNMA[ad]} fayans, şap, boya, badana, alçı, sıva ve beton işleri. "
              f"Banyo-mutfak tadilatı ve genel tamirat. Ücretsiz keşif: {TEL_GORUNEN}")
         yaz(f"{slug}-tadilat.html",
             head(t, d, f"{BASE_URL}/{slug}-tadilat") + header("./") +
             govde(f"{ad} Tadilat ve Tamirat",
-                  f"{ad}'da fayans, şap, boya-badana, alçı-sıva ve beton işleri için ücretsiz keşif ve yazılı fiyat teklifi.",
+                  f"{BULUNMA[ad]} fayans, şap, boya-badana, alçı-sıva ve beton işleri için ücretsiz keşif ve yazılı fiyat teklifi.",
                   f"{ad}: {tanim}. Komşu ilçelere de hizmet veriyoruz.", aktif=slug))
 
     # Sitemap
